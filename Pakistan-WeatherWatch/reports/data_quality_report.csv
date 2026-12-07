@@ -1,0 +1,14 @@
+column,missing_values
+city,0
+date,0
+temperature_max,0
+temperature_min,0
+temperature_mean,0
+precipitation,0
+rain,0
+wind_speed_max,0
+wind_gusts_max,0
+year,0
+month,0
+month_name,0
+day,0
